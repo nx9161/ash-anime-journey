@@ -1,15 +1,13 @@
-# Ash’s Anime Journey
-Unofficial fan prototype. This is not part of Kian’s Journey and does not read or write its save.
+# Sinnoh: Twinleaf to Oreburgh
 
-Open index.html in a browser. On iPhone, if the ChatGPT attachment preview only shows text or a blank page, download the file and open it in a desktop browser. The prototype contains 27 chapters covering major events in all 25 seasons plus the epilogue; it is not a transcription or an episode-by-episode recreation.
+[Play the opening](https://nx9161.github.io/ash-anime-journey/)
 
-### Contents and rebuild
-- src/anime/chapters.json — original retellings, mapped to episode codes, locations, forms, scene moves, and documented ability moments.
-- src/anime/pokedex.json — offline snapshot of community PokéAPI stats, typings, abilities, moves and sprites. Sprites are game references from the PokéAPI sprites repository, not anime frames.
-- src/anime/campaign.mjs and campaign.css — stand-alone game UI and compact practice battle engine.
-- node scripts/build-campaign.mjs — validate all scene IDs and rebuild the portable HTML.
-- python scripts/snapshot-anime-pokedex.py --cache /tmp/ash-poke-cache — refresh PokéAPI resources from their documented endpoints; caches each response locally.
+An unofficial, mobile-friendly browser RPG based on **Pokémon Diamond (Nintendo DS)**. This build follows the opening through the **Coal Badge**, with original maps and interface. It is not a ROM, an emulator, or the complete Diamond campaign.
 
-Episode links in the game point to the matching Bulbapedia entries; the overall season order follows Pokémon’s English-language TV catalog. The playable battles use simplified game mechanics and the cached PokéAPI type chart, not a simulation of every anime rule. The story outcome remains fixed even if practice ends differently. Noncombat events are story scenes. No official scripts, dialogue tracks, music, or anime footage are included. Pokémon characters, names and sprites belong to their respective rights holders. This is an unofficial fan prototype, not an official release.
+Walk around Twinleaf Town, select Turtwig, Chimchar or Piplup at Lake Verity, meet Rowan, and explore the tall grass and underground routes. Catch wild Pokémon, train and evolve your party, battle Barry, and challenge Roark's Geodude, Onix and Cranidos. Includes Pokémon Centers, marts, a Pokédex, local saves, and touch controls. On keyboard: arrows/WASD move, Z interacts, X goes back, Enter opens the menu.
 
-[Play online](https://nx9161.github.io/ash-anime-journey/) once GitHub Pages has deployed the repository.
+- `diamond-src/` contains the original world layout, game engine, interface, and cached community battle data.
+- Rebuild: `cd diamond-src && python build.py && cp index.html ../index.html`
+- Refresh the data separately: `cd diamond-src && python snapshot.py`. Site builds never depend on the API being up.
+- [Diamond & Pearl route reference](https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Diamond_and_Pearl) · [PokéAPI](https://pokeapi.co/v2/) for community species, moves, types and sprites. Pokémon characters and sprites belong to their respective rights holders.
+- The earlier [Ash and Pikachu anime prototype](https://nx9161.github.io/ash-anime-journey/anime/) is preserved. Its source remains in `src/anime/`. Kian’s Journey is a separate project and is not changed by this build.
