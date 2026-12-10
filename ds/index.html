@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#0c1724">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://cdn.emulatorjs.org blob: 'unsafe-eval'; style-src 'self' 'unsafe-inline' https://cdn.emulatorjs.org; img-src 'self' https://cdn.emulatorjs.org data: blob:; connect-src 'self' blob: https://cdn.emulatorjs.org; font-src 'self' https://cdn.emulatorjs.org data:; media-src 'self' blob: data: https://cdn.emulatorjs.org; worker-src 'self' blob: https://cdn.emulatorjs.org; base-uri 'none'; form-action 'none'">
+<title>Original DS Cartridge Player</title>
+<link rel="stylesheet" href="./style.css">
+<script defer src="./player.js"></script>
+</head>
+<body>
+<main class="wrap">
+  <nav><a href="../">← Sinnoh browser remake</a><span>LOCAL ROM PLAYER</span></nav>
+  <header><p class="eyebrow">NINTENDO DS · BRING YOUR OWN CARTRIDGE DUMP</p><h1>Original DS<br>Cartridge Player</h1><p class="lead">Play your own copy of Pokémon Diamond, not the browser remake. No game file is included.</p></header>
+  <section id="setup" aria-labelledby="select-title">
+    <div class="mark" aria-hidden="true">◆</div>
+    <div>
+      <h2 id="select-title">Select your .nds file</h2>
+      <p>Choose an unzipped cartridge dump from your device. This page reads it locally; the emulator itself downloads from the EmulatorJS CDN.</p>
+      <input type="file" id="rom" accept=".nds,application/octet-stream">
+      <p id="file-note" role="status" aria-live="polite">No cartridge selected.</p>
+      <button id="launch" disabled>Launch game</button>
+    </div>
+  </section>
+  <section id="player-panel" aria-label="Nintendo DS emulator" hidden>
+    <div class="gamebar"><span id="cart"></span><button type="button" id="back" class="secondary">Close player</button></div>
+    <div id="game" aria-label="Emulator canvas"></div>
+    <p id="progress" role="status" aria-live="polite">Loading the emulator…</p>
+  </section>
+  <details>
+    <summary>Controls and saves</summary>
+    <p>The emulator provides touch controls and button mapping. If the game is silent on iPhone, tap the game screen to enable audio.</p>
+    <p>Save from inside the game, then use the emulator’s save-file export to keep a backup. Browser data can be cleared by the device or private browsing.</p>
+  </details>
+  <footer>Not affiliated with Nintendo or The Pokémon Company. <a href="https://github.com/EmulatorJS/EmulatorJS/releases/tag/v4.2.3" rel="noopener" target="_blank">EmulatorJS 4.2.3</a> · melonDS core. No ROM or BIOS distributed.</footer>
+</main>
+</body>
+</html>
