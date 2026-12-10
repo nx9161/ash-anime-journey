@@ -1,0 +1,40 @@
+#saga-open{background:#ffd474;color:#182025;border:2px solid #17292f;border-radius:6px;padding:7px 10px;min-height:44px;font:700 14px/1.1 system-ui;cursor:pointer}
+
+#saga-dialog{margin:auto;width:min(760px,calc(100% - 16px));max-width:none;max-height:min(94dvh,920px);border:2px solid #294253;border-radius:14px;padding:0;background:#101e2a;color:#eff7f7;overflow:auto;overscroll-behavior:contain;touch-action:pan-y;font:16px/1.45 system-ui;user-select:text;color-scheme:dark}
+#saga-dialog::backdrop{background:#071018ef}
+#saga-dialog *{box-sizing:border-box;touch-action:pan-y}
+.sg-banner{position:sticky;top:0;z-index:2;background:#0b1822;border-bottom:1px solid #344b59;padding:11px 16px;display:flex;align-items:center;gap:12px;justify-content:space-between;font-size:15px}
+.sg-banner strong{color:#ffd474}.sg-banner span{color:#aac1cb}.sg-progress{accent-color:#ffc468;width:72px}
+#saga-dialog button,#saga-dialog select{font:700 15px/1.2 system-ui;color:#eef5fa;border:1px solid #567180;background:#243c4a;border-radius:7px;padding:9px 12px;min-height:44px;cursor:pointer}
+#saga-dialog button:focus-visible,#saga-dialog select:focus-visible{outline:2px solid #ffe1aa;outline-offset:2px}
+#saga-dialog button:disabled{opacity:.55;cursor:default}
+.sg-body{padding:16px 24px 18px}
+.sg-head{padding-bottom:12px}
+.sg-choose{display:flex;align-items:center;gap:8px;color:#b8ccd5;font-size:14px;margin-bottom:14px}
+.sg-choose select{max-width:100%;min-width:0;flex:1}
+.sg-overline{color:#ffd474;font-size:13px;letter-spacing:1.5px;font-weight:800;text-transform:uppercase}
+.sg-head h2{font-size:clamp(26px,5vw,41px);line-height:1.1;margin:3px 0 5px}
+.sg-place,.sg-credit{color:#a7c1cb}.sg-credit{font-size:12px;margin-top:16px}.sg-credit a{color:#a9d6e8}
+.sg-story,.sg-log{background:#172d3a;border:1px solid #3a5966;border-radius:8px;padding:14px;margin:0 0 12px}
+.sg-story p{margin:4px 0 12px;max-width:66ch}.sg-story p:last-child{margin-bottom:0}
+.sg-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:12px}
+#saga-dialog .sg-primary{background:#ffd474;border-color:#f2cf83;color:#14212a}
+.sg-field{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:9px}
+.sg-mon{min-width:0;padding:9px;border:1px solid #496273;border-radius:9px;background:radial-gradient(ellipse at 50% 20%,var(--t,#345c70),#162933 69%);text-align:center}
+.sg-mon h3{font-size:17px;line-height:1.1;margin:2px 0 6px;overflow-wrap:anywhere}
+.sg-mon-label,.sg-hp,.sg-move small{font-size:12px;color:#d3e5ed}
+.sg-sigil{font-size:54px;line-height:1.1;color:#fff4d2;text-shadow:0 3px #12202a}
+.sg-type{font-size:11px;border:1px solid #ffffff3a;border-radius:4px;background:var(--t,#345162);color:white;padding:2px 5px;letter-spacing:.3px;margin:1px 2px;display:inline-block}
+.sg-electric{--t:#786014}.sg-fire{--t:#8a392a}.sg-water{--t:#195d87}.sg-rock,.sg-ground{--t:#6f503a}.sg-ice,.sg-flying{--t:#345c80}.sg-grass,.sg-bug{--t:#315f38}.sg-fighting{--t:#713b22}.sg-poison,.sg-ghost,.sg-psychic{--t:#624080}.sg-dragon{--t:#364c8e}.sg-dark,.sg-steel{--t:#404e5c}.sg-fairy{--t:#7c416a}
+.sg-health{height:8px;background:#07171f;border-radius:6px;margin:8px 0 2px;overflow:hidden}.sg-health i{display:block;height:100%;background:#9ee4ab}
+.sg-moves{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.sg-moves small{display:block;margin-top:2px}
+.sg-finish{color:#ffd474}
+@media(max-width:540px){.sg-body{padding:12px}.sg-banner{padding:8px 10px;gap:6px}.sg-progress{width:45px}.sg-actions button{flex:1 1 auto}.sg-head{padding-bottom:8px}.sg-story{padding:11px}}
+
+.sg-sprite{display:block;width:100px;height:100px;object-fit:contain;image-rendering:pixelated;margin:0 auto}
+.sg-cast{display:flex;gap:8px;margin-bottom:10px}
+.sg-cast>div{flex:1;max-width:50%;text-align:center;background:#162c39;border:1px solid #344f5b;border-radius:7px;padding-bottom:5px}
+.sg-cast strong{display:block}.sg-cast .sg-sprite{width:76px;height:76px}
+.sg-cast .sg-sigil{height:76px;padding-top:4px}
+#saga-dialog .sg-event{border-left:3px solid #e0a54d}

@@ -1,0 +1,513 @@
+[
+  {
+    "season": 1,
+    "region": "Kanto",
+    "title": "The partner who wouldn't listen",
+    "place": "Route 1 · outside Pallet Town",
+    "lead": "pikachu",
+    "foe": "spearow",
+    "moves": [
+      "thunder-shock"
+    ],
+    "setup": "Ash oversleeps on the day he is supposed to choose his first Pokémon. Professor Oak has one left: a Pikachu who refuses the Poké Ball. On the road, a flock of Spearow corners them in a storm.",
+    "turn": "Ash puts himself between Pikachu and the flock. Pikachu finally chooses to stand with him.",
+    "end": "Misty and Brock join the road trip. Ash earns his badges and reaches the Indigo League, but his Charizard refuses to fight for him against Ritchie. His first league ends in defeat.",
+    "episode": "EP001",
+    "foeMoves": [],
+    "scene": "Storm rescue",
+    "event": "A lightning strike backs up Pikachu’s attack. This is a story event, not a normal turn-based battle."
+  },
+  {
+    "season": 1,
+    "region": "Kanto",
+    "title": "Pikachu stays Pikachu",
+    "place": "Vermilion Gym",
+    "episode": "EP014",
+    "lead": "pikachu",
+    "foe": "raichu",
+    "moves": [
+      "quick-attack"
+    ],
+    "foeMoves": [
+      "body-slam",
+      "thunderbolt"
+    ],
+    "setup": "Lt. Surge’s Raichu beats Pikachu in their first match. Ash is offered a Thunder Stone, but leaves the choice to Pikachu.",
+    "turn": "Pikachu rejects the stone. In the rematch, it uses Agility and Quick Attack to stay out of Raichu’s way and strike back.",
+    "event": "Keep Pikachu unevolved. In the anime, its speed and patience win the rematch.",
+    "end": "Pikachu wins as itself, and Ash earns the Thunder Badge. Pikachu never evolves during Ash’s journey."
+  },
+  {
+    "season": 2,
+    "region": "Orange Islands",
+    "title": "A league on the water",
+    "place": "Valencia Island → Pummelo Island",
+    "lead": "pikachu",
+    "foe": "dragonite",
+    "moves": [
+      "thunder"
+    ],
+    "setup": "Oak sends Ash to Professor Ivy. Brock stays with her for a time, and Pokémon watcher Tracey joins Ash and Misty on the islands.",
+    "turn": "The Orange League asks more than ordinary gym battles. After the island challenges, Ash faces Drake and his Dragonite.",
+    "end": "Ash wins the Orange League and returns to Pallet Town. A new challenge lies in Johto.",
+    "episode": "EP112",
+    "foeMoves": [
+      "hyper-beam"
+    ]
+  },
+  {
+    "season": 3,
+    "region": "Johto",
+    "title": "A new team, one old friend",
+    "place": "Azalea Gym, Johto",
+    "lead": "cyndaquil",
+    "foe": "scyther",
+    "moves": [
+      "flamethrower"
+    ],
+    "setup": "Brock rejoins Ash and Misty. Ash begins building a new team, catching Pokémon including Chikorita, Cyndaquil and Totodile.",
+    "turn": "At Violet Gym, a Flying-type specialist tests his new team. Later, Bugsy's Scyther is a different kind of challenge.",
+    "end": "The badges begin to add up, but the new team still has to learn how to work together.",
+    "episode": "EP144",
+    "foeMoves": [
+      "fury-cutter"
+    ]
+  },
+  {
+    "season": 4,
+    "region": "Johto",
+    "title": "The team grows up",
+    "place": "Johto · abandoned power plant",
+    "lead": "bayleef",
+    "foe": null,
+    "moves": [],
+    "setup": "Ash, Misty and Brock keep moving through Johto, meeting trainers with very different bonds to their Pokémon.",
+    "turn": "Chikorita evolves into Bayleef while protecting Ash. Its size changes, but its trust in him doesn't.",
+    "end": "The journey leads toward Olivine. The road to the Silver Conference is still open.",
+    "episode": "EP199",
+    "foeMoves": [],
+    "scene": "Chikorita evolves"
+  },
+  {
+    "season": 5,
+    "region": "Johto",
+    "title": "Finally, Gary",
+    "place": "Silver Conference · rock field",
+    "lead": "charizard",
+    "foe": "blastoise",
+    "moves": [
+      "flamethrower",
+      "seismic-toss"
+    ],
+    "setup": "After the final Johto badge, Ash meets his oldest rival at the Silver Conference. Gary's Blastoise has a clear type advantage over Charizard.",
+    "turn": "Ash and Charizard overcome that advantage. For the first time in a league, Ash beats Gary.",
+    "end": "Harrison defeats Ash in the next round. Misty and Brock leave for home, and Ash decides to start over again in Hoenn.",
+    "episode": "EP270",
+    "foeMoves": [
+      "hydro-pump"
+    ]
+  },
+  {
+    "season": 6,
+    "region": "Hoenn",
+    "title": "New roads, new rivals",
+    "place": "Dewford Island · geyser field",
+    "lead": "treecko",
+    "foe": "hariyama",
+    "moves": [
+      "quick-attack",
+      "pound"
+    ],
+    "setup": "Ash arrives with Pikachu. May and her brother Max join him, and Brock returns. May discovers Pokémon Contests while Ash begins the gym circuit.",
+    "turn": "In his rematch at the geysers, Ash and Treecko face Hariyama, the evolved form of the Makuhita he met in his first attempt.",
+    "end": "He earns the Dewford badge in a rematch. May's goal and Ash's now run side by side.",
+    "episode": "AG031",
+    "foeMoves": [
+      "arm-thrust"
+    ]
+  },
+  {
+    "season": 7,
+    "region": "Hoenn",
+    "title": "The weather teams close in",
+    "place": "Mauville → Fortree",
+    "lead": "swellow",
+    "foe": "swellow",
+    "moves": [
+      "wing-attack"
+    ],
+    "setup": "May pursues ribbons and Ash pursues badges. Behind them, Team Aqua and Team Magma are searching for the Pokémon that control sea and land.",
+    "turn": "At Fortree Gym, Ash's Swellow faces Winona's Swellow in an aerial battle.",
+    "end": "Ash stays on course for the league as the rivalry between the weather teams becomes a threat to Hoenn itself.",
+    "episode": "AG085",
+    "foeMoves": [
+      "aerial-ace"
+    ]
+  },
+  {
+    "season": 8,
+    "region": "Hoenn",
+    "title": "Ever Grande",
+    "place": "Sootopolis → Ever Grande City",
+    "lead": "pikachu",
+    "foe": "meowth",
+    "moves": [
+      "thunder",
+      "iron-tail"
+    ],
+    "setup": "The conflict around Kyogre and Groudon comes to a head. With Hoenn safe again, Ash earns his final badge and enters the Ever Grande Conference.",
+    "turn": "Tyson's Meowth outlasts Pikachu after their Iron Tail clash. A league rival need not be an enemy.",
+    "end": "Ash finishes in the top eight. He learns of the Battle Frontier and heads for a different kind of challenge.",
+    "episode": "AG131",
+    "foeMoves": [
+      "thunderbolt",
+      "iron-tail"
+    ]
+  },
+  {
+    "season": 9,
+    "region": "Battle Frontier",
+    "title": "The seventh symbol",
+    "place": "Kanto · Battle Pyramid",
+    "lead": "pikachu",
+    "foe": "regice",
+    "moves": [
+      "thunderbolt",
+      "iron-tail"
+    ],
+    "setup": "The Battle Frontier replaces gym badges with symbols. Brandon's Battle Pyramid is the final obstacle.",
+    "turn": "In the decisive rematch, Pikachu faces Brandon's Regice. The same partner who once refused to walk with Ash is now the one he trusts to finish.",
+    "end": "Ash wins his final symbol and declines the chance to become a Frontier Brain. Sinnoh is next.",
+    "episode": "AG190",
+    "foeMoves": [
+      "ice-beam",
+      "focus-punch"
+    ]
+  },
+  {
+    "season": 10,
+    "region": "Sinnoh",
+    "title": "Two ways to train",
+    "place": "Oreburgh Gym · rematch",
+    "lead": "turtwig",
+    "foe": "rampardos",
+    "moves": [
+      "razor-leaf",
+      "tackle"
+    ],
+    "setup": "Dawn joins Ash and Brock. She wants to become a top Coordinator. Ash meets Paul, who values performance enough to abandon a Pokémon he judges too weak.",
+    "turn": "Roark’s Cranidos has evolved since their first meeting. In the rematch, Turtwig uses the battlefield to get a clean attack against Rampardos.",
+    "end": "Ash and Paul's disagreement over how to train is just beginning.",
+    "episode": "DP018",
+    "foeMoves": [
+      "flamethrower",
+      "zen-headbutt"
+    ]
+  },
+  {
+    "season": 11,
+    "region": "Sinnoh",
+    "title": "Chimchar gets another chance",
+    "place": "Sinnoh · roadside battle",
+    "lead": "chimchar",
+    "foe": "ursaring",
+    "moves": [
+      "flamethrower",
+      "dig"
+    ],
+    "setup": "Paul has released Chimchar, and Ash has taken it in. The team has to help it use its strength without making fear the reason it fights.",
+    "turn": "Paul's Ursaring pushes Chimchar hard enough for Blaze to surge. Winning control matters more than winning the exchange.",
+    "end": "Chimchar continues with Ash. Its growth will become the answer to a question Paul never stopped asking.",
+    "episode": "DP081",
+    "foeMoves": [
+      "hammer-arm",
+      "focus-blast"
+    ],
+    "event": "Blaze flares during Chimchar’s battle with Ursaring. In the practice battle, Fire moves get a boost at low HP.",
+    "ability": "blaze"
+  },
+  {
+    "season": 12,
+    "region": "Sinnoh",
+    "title": "The summit",
+    "place": "Lake Acuity · full battle",
+    "lead": "monferno",
+    "foe": "electabuzz",
+    "moves": [
+      "mach-punch"
+    ],
+    "setup": "At Lake Acuity, Ash's full team loses badly to Paul. Team Galactic is closing in on Dialga and Palkia at the same time.",
+    "turn": "Chimchar evolves mid-battle and immediately learns Mach Punch. Paul’s Electabuzz still defeats it.",
+    "end": "Team Galactic's plan collapses. Ash still has to prove what his team has learned against Paul.",
+    "episode": "DP132",
+    "foeMoves": [
+      "thunder-punch"
+    ]
+  },
+  {
+    "season": 13,
+    "region": "Sinnoh",
+    "title": "The answer to Paul",
+    "place": "Lily of the Valley Conference",
+    "lead": "infernape",
+    "foe": "electivire",
+    "moves": [
+      "flare-blitz",
+      "mach-punch"
+    ],
+    "setup": "Ash and Paul meet in the Sinnoh League. Their final matchup brings Infernape, the Pokémon Paul once released, against Electivire.",
+    "turn": "Infernape calls on Blaze and stays in control. Ash wins, and Paul acknowledges Infernape's strength.",
+    "end": "Ash loses to Tobias in the semifinals after defeating Darkrai and Latios. Dawn and Brock take separate paths.",
+    "episode": "DP188",
+    "foeMoves": [
+      "thunder-punch"
+    ],
+    "event": "Infernape remains in control when Blaze activates. In practice, Fire moves get a boost at low HP.",
+    "ability": "blaze"
+  },
+  {
+    "season": 14,
+    "region": "Unova",
+    "title": "A reset in Unova",
+    "place": "Striaton Gym",
+    "lead": "oshawott",
+    "foe": "pansage",
+    "moves": [
+      "razor-shell",
+      "water-gun"
+    ],
+    "setup": "Ash reaches Unova with Pikachu. Iris and Cilan join him. Trip becomes an early rival, and Ash sets out with another new team.",
+    "turn": "Oshawott gets past Cilan's Pansage by recovering its scalchop and landing Razor Shell.",
+    "end": "Ash earns the Trio Badge. Cilan leaves the gym to travel with Ash and Iris.",
+    "episode": "BW006",
+    "foeMoves": [
+      "bullet-seed",
+      "solar-beam"
+    ]
+  },
+  {
+    "season": 15,
+    "region": "Unova",
+    "title": "Earn the badge, not the excuse",
+    "place": "Nimbasa → Virbank",
+    "lead": "pikachu",
+    "foe": "garbodor",
+    "moves": [
+      "iron-tail",
+      "electro-ball"
+    ],
+    "setup": "Ash and his friends return to the badge hunt. In Virbank, Roxie sets an unusual gym format: she uses three Pokémon against Ash's six.",
+    "turn": "Her Garbodor pushes the whole team. Pikachu has to finish what several teammates started.",
+    "end": "Ash earns the eighth badge and turns his attention to the Unova League.",
+    "episode": "BW084",
+    "foeMoves": [
+      "gunk-shot",
+      "venoshock",
+      "double-slap"
+    ],
+    "event": "Pikachu’s Static paralyzes Garbodor during the battle. In practice, a direct-contact hit may trigger it.",
+    "ability": "static"
+  },
+  {
+    "season": 16,
+    "region": "Unova",
+    "title": "A battle Ash can't stop",
+    "place": "Vertress → Team Plasma → Decolore",
+    "lead": "pikachu",
+    "foe": "lucario",
+    "moves": [
+      "electro-ball"
+    ],
+    "setup": "Ash beats Trip at Vertress, then faces Cameron. Cameron has fewer Pokémon but a Riolu that evolves mid-battle.",
+    "turn": "Lucario defeats Pikachu and ends Ash's run. Ash later meets N and confronts Team Plasma's attempt to control Pokémon.",
+    "end": "Ash says goodbye to Iris and Cilan and continues toward Kalos.",
+    "episode": "BW108",
+    "foeMoves": [
+      "aura-sphere"
+    ]
+  },
+  {
+    "season": 17,
+    "region": "Kalos",
+    "title": "An unlikely rescue",
+    "place": "Santalune Gym · rematch",
+    "lead": "pikachu",
+    "foe": "vivillon",
+    "moves": [
+      "electro-ball",
+      "thunderbolt"
+    ],
+    "setup": "Ash arrives in Kalos and meets Clemont, Bonnie and Serena. A Froakie with a habit of leaving its trainers chooses to join him.",
+    "turn": "In the Santalune rematch, Viola's Vivillon puts Pikachu to sleep. Ash has Pikachu use its own electricity to wake up, then Pikachu answers with Thunderbolt.",
+    "end": "A rematch earns him his first Kalos badge. Froakie and Ash are building a partnership unlike his others.",
+    "episode": "XY006",
+    "foeMoves": [
+      "solar-beam"
+    ]
+  },
+  {
+    "season": 18,
+    "region": "Kalos",
+    "title": "A different kind of strength",
+    "place": "Laverre Gym",
+    "lead": "hawlucha",
+    "foe": "spritzee",
+    "moves": [
+      "flying-press",
+      "high-jump-kick"
+    ],
+    "setup": "Ash keeps chasing badges. Serena pursues Pokémon Showcases, learning to keep performing after an early setback.",
+    "turn": "Valerie's Spritzee has a type advantage over Hawlucha and uses Trick Room. Hawlucha breaks out of the setup and wins.",
+    "end": "The gym run continues while Serena starts building a path of her own.",
+    "episode": "XY074",
+    "foeMoves": [
+      "moonblast"
+    ]
+  },
+  {
+    "season": 19,
+    "region": "Kalos",
+    "title": "One battle short",
+    "place": "Lumiose Conference",
+    "lead": "greninja-ash",
+    "foe": "charizard-mega-x",
+    "moves": [
+      "water-shuriken"
+    ],
+    "setup": "Ash and Greninja's bond changes how they battle. At the Kalos League, they reach the final and face Alain's Mega Charizard X.",
+    "turn": "Ash loses the final. The league result barely has time to sink in before Team Flare attacks Lumiose.",
+    "end": "Ash and his friends help stop Team Flare. Greninja stays in Kalos to help deal with the remaining roots; Ash travels onward.",
+    "episode": "XY131",
+    "foeMoves": [
+      "blast-burn"
+    ],
+    "event": "Ash-Greninja’s transformation is tied to its bond with Ash in the anime. The practice scene starts in that form.",
+    "ability": "battle-bond"
+  },
+  {
+    "season": 20,
+    "region": "Alola",
+    "title": "Ash stays for school",
+    "place": "Melemele Island · Pancake Race",
+    "lead": "pikachu",
+    "foe": "raichu-alola",
+    "moves": [],
+    "setup": "A trip to Alola turns into a stay at the Pokémon School. Ash gets a Z-Ring and makes friends with Lana, Kiawe, Lillie, Mallow and Sophocles.",
+    "turn": "Instead of an ordinary badge route, Ash learns about island trials and Z-Moves. His classmate Sophocles helps show him how different a team can be.",
+    "end": "The school becomes a home base, not another town Ash walks through once.",
+    "episode": "SM013",
+    "foeMoves": [],
+    "scene": "Pancake Race · not a battle",
+    "event": "Pikachu and Nina’s Alolan Raichu are racing, not fighting."
+  },
+  {
+    "season": 21,
+    "region": "Alola",
+    "title": "Across the Ultra Wormhole",
+    "place": "Alola · Ultra Space",
+    "lead": "pikachu",
+    "foe": "nihilego",
+    "moves": [
+      "10-000-000-volt-thunderbolt"
+    ],
+    "setup": "Lillie's family is pulled into a crisis involving Ultra Beasts. Ash and the others cross into Ultra Space to help bring Lusamine home.",
+    "turn": "The rescue asks for cooperation rather than a tournament win.",
+    "end": "The students become Ultra Guardians, helping displaced Ultra Beasts return home.",
+    "episode": "SM054",
+    "foeMoves": [],
+    "scene": "Lusamine fused with Nihilego",
+    "event": "Ash and Pikachu use 10,000,000 Volt Thunderbolt to free Lusamine."
+  },
+  {
+    "season": 22,
+    "region": "Alola",
+    "title": "Ash wins a regional league",
+    "place": "Manalo Conference",
+    "lead": "lycanroc-dusk",
+    "foe": "lycanroc-midnight",
+    "moves": [
+      "accelerock",
+      "stone-edge"
+    ],
+    "setup": "Alola holds its first Pokémon League. Ash and his classmates enter, and Ash reaches the final against Gladion.",
+    "turn": "Lycanroc’s form matters here: Ash’s Dusk Form Lycanroc faces Gladion’s Midnight Form and uses Counter against a Counter to win.",
+    "end": "Ash goes on to face Professor Kukui in an exhibition, ending with Pikachu against Tapu Koko. He leaves Alola ready to travel again.",
+    "episode": "SM139",
+    "foeMoves": [
+      "stone-edge"
+    ],
+    "event": "Ash uses Dusk Form Lycanroc; Gladion uses Midnight Form. The anime’s decisive Counter exchange is part of the story outcome."
+  },
+  {
+    "season": 23,
+    "region": "Journeys",
+    "title": "The world becomes the route",
+    "place": "Vermilion Gym",
+    "lead": "gengar",
+    "foe": "raichu",
+    "moves": [
+      "psychic"
+    ],
+    "setup": "Ash and Goh become research fellows at Cerise Laboratory. Goh wants to find Mew; Ash enters the World Coronation Series after seeing Leon fight.",
+    "turn": "At Vermilion Gym, Ash switches to Gengar against Visquez's Raichu. Gengar stops Volt Tackle with Psychic; Pikachu later faces Electrode.",
+    "end": "Ash starts climbing the rankings. He and Goh can travel together without having to chase the same finish line.",
+    "episode": "JN018",
+    "foeMoves": [
+      "volt-tackle"
+    ]
+  },
+  {
+    "season": 24,
+    "region": "Journeys",
+    "title": "Into the upper ranks",
+    "place": "Stow-on-Side Stadium, Galar",
+    "lead": "lucario-mega",
+    "foe": "machamp",
+    "moves": [
+      "steel-beam"
+    ],
+    "setup": "Ash pushes through the World Coronation Series, meets old friends and builds a team that can use multiple battle systems.",
+    "turn": "Ash Mega Evolves Lucario against Bea’s Gigantamax Machamp. Lucario learns Steel Beam and finishes the match after Machamp returns to its normal size.",
+    "end": "Ash moves closer to the Masters Eight while Goh continues working toward Project Mew.",
+    "episode": "JN086",
+    "foeMoves": [
+      "bullet-punch"
+    ],
+    "scene": "Stow-on-Side Stadium · after Dynamax expires",
+    "event": "Ash Mega Evolves Lucario and Bea Gigantamaxes Machamp. The practice matchup begins after Machamp returns to normal size, when Lucario can use Steel Beam.",
+    "ability": "adaptability"
+  },
+  {
+    "season": 25,
+    "region": "Journeys",
+    "title": "The world's strongest trainer",
+    "place": "Wyndon · Masters Eight",
+    "lead": "pikachu",
+    "foe": "charizard",
+    "moves": [
+      "thunderbolt"
+    ],
+    "setup": "Ash reaches the Masters Eight. After defeating Steven and Cynthia, he faces the reigning Monarch, Leon.",
+    "turn": "The final comes down to Pikachu and Charizard. Pikachu wins, making Ash the World Coronation Series Monarch.",
+    "end": "The result answers who won the tournament. It doesn't answer what Ash means when he says he wants to be a Pokémon Master.",
+    "episode": "JN132",
+    "foeMoves": [
+      "fire-blast"
+    ],
+    "event": "The final clash is Pikachu’s Thunderbolt against Leon’s Charizard. The practice result does not change Ash’s win."
+  },
+  {
+    "season": 25,
+    "region": "Epilogue",
+    "title": "The road doesn't end",
+    "place": "Pallet Town → the next road",
+    "lead": "pikachu",
+    "foe": null,
+    "moves": [],
+    "setup": "Ash travels with Misty and Brock again and meets Pokémon he hasn't seen in years. Back home, Gary asks what's left after becoming the world's strongest trainer.",
+    "turn": "Ash realizes that being a Pokémon Master, to him, means befriending Pokémon he hasn't met yet.",
+    "end": "Ash sets out with Pikachu again. The story ends with the two of them still walking.",
+    "episode": "JN147",
+    "foeMoves": []
+  }
+]
